@@ -14,11 +14,12 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
       backgroundColor: Colors.black,
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Colors.black,
-        
-        items: [
-        BottomNavigationBarItem(icon: Icon(Icons.home))
-      ],),
 
+        items: [
+          BottomNavigationBarItem(icon: Icon(Icons.home)),
+          BottomNavigationBarItem(icon: Icon(Icons.music_note)),
+        ],
+      ),
     );
   }
 }
