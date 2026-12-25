@@ -16,11 +16,13 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
       BottomAppBar(
         color: Colors.black,
         child: Row(
+          mainAxisAlignment: .spaceBetween,
           children: [
-            IconButton(onPressed: (){}, icon: Icon(Icons.home)),
+            IconButton(onPressed: (){}, icon: Icon(Icons.home_outlined)),
             IconButton(onPressed: (){}, icon: Icon(Icons.music_note)),
             CircleAvatar(
               backgroundColor: Colors.white,
+              radius: 32,
             ),
             IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)),
             CircleAvatar(
