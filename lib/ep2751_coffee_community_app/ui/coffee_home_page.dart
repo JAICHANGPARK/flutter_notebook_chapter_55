@@ -12,14 +12,17 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.black,
-      bottomNavigationBar: BottomNavigationBar(
-        backgroundColor: Colors.black,
+      bottomNavigationBar:
+      BottomAppBar(
+        child: Row(
+          children: [
+            IconButton(onPressed: (){}, icon: Icon(Icons.home)),
+            IconButton(onPressed: (){}, icon: Icon(Icons.music_note))
+          ],
+        ),
+      )
 
-        items: [
-          BottomNavigationBarItem(icon: Icon(Icons.home)),
-          BottomNavigationBarItem(icon: Icon(Icons.music_note)),
-        ],
-      ),
+
     );
   }
 }
