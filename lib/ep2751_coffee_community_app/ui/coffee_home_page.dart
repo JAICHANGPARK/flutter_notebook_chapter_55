@@ -27,7 +27,9 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
               backgroundColor: Colors.white,
               radius: 32,
             ),
-            IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)),
+            IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)
+
+            , iconSize: 32,),
             CircleAvatar(
               backgroundColor: Colors.white,
             ),
