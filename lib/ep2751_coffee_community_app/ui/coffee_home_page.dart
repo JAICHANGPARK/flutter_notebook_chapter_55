@@ -19,9 +19,9 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
           mainAxisAlignment: .spaceBetween,
           children: [
             IconButton(onPressed: (){}, icon: Icon(Icons.home_outlined),
-            iconSize: 32,),
+            iconSize: 30,),
             IconButton(onPressed: (){}, icon: Icon(Icons.music_note),
-              iconSize: 32,
+              iconSize: 30,
             ),
             CircleAvatar(
               backgroundColor: Colors.white,
@@ -29,7 +29,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
             ),
             IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)
 
-            , iconSize: 32,),
+            , iconSize: 30,),
             CircleAvatar(
               backgroundColor: Colors.white,
             ),
