@@ -12,32 +12,31 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.black,
-      bottomNavigationBar:
-      BottomAppBar(
+      bottomNavigationBar: BottomAppBar(
         color: Colors.black,
         child: Row(
           mainAxisAlignment: .spaceBetween,
           children: [
-            IconButton(onPressed: (){}, icon: Icon(Icons.home_outlined),
-            iconSize: 30,),
-            IconButton(onPressed: (){}, icon: Icon(Icons.music_note),
+            IconButton(
+              onPressed: () {},
+              icon: Icon(Icons.home_outlined),
               iconSize: 30,
             ),
-            CircleAvatar(
-              backgroundColor: Colors.white,
-              radius: 32,
+            IconButton(
+              onPressed: () {},
+              icon: Icon(Icons.music_note),
+              iconSize: 30,
             ),
-            IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)
-
-            , iconSize: 30,),
-            CircleAvatar(
-              backgroundColor: Colors.white,
+            CircleAvatar(backgroundColor: Colors.white, radius: 32),
+            IconButton(
+              onPressed: () {},
+              icon: Icon(Icons.calendar_today),
+              iconSize: 30,
             ),
+            CircleAvatar(backgroundColor: Colors.white),
           ],
         ),
-      )
-
-
+      ),
     );
   }
 }
