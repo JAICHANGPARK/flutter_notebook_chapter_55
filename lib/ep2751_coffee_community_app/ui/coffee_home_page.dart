@@ -14,10 +14,18 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
       backgroundColor: Colors.black,
       bottomNavigationBar:
       BottomAppBar(
+        color: Colors.black,
         child: Row(
           children: [
             IconButton(onPressed: (){}, icon: Icon(Icons.home)),
-            IconButton(onPressed: (){}, icon: Icon(Icons.music_note))
+            IconButton(onPressed: (){}, icon: Icon(Icons.music_note)),
+            CircleAvatar(
+              backgroundColor: Colors.white,
+            ),
+            IconButton(onPressed: (){}, icon: Icon(Icons.calendar_today)),
+            CircleAvatar(
+              backgroundColor: Colors.white,
+            ),
           ],
         ),
       )
