@@ -18,8 +18,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
         child: Row(
           mainAxisAlignment: .spaceBetween,
           children: [
-            IconButton(onPressed: (){}, icon: Icon(Icons.home_outlined)),
-            IconButton(onPressed: (){}, icon: Icon(Icons.music_note)),
+            IconButton(onPressed: (){}, icon: Icon(Icons.home_outlined),
+            iconSize: 32,),
+            IconButton(onPressed: (){}, icon: Icon(Icons.music_note),
+              iconSize: 32,
+            ),
             CircleAvatar(
               backgroundColor: Colors.white,
               radius: 32,
