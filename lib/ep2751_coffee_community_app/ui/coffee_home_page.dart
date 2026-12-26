@@ -23,7 +23,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
             ),
           ),
           Positioned(
-            child: (
+            child: SafeArea(
               child: Column(
                 children: [
                   Row(
