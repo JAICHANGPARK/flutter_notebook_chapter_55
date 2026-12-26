@@ -27,10 +27,13 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
               child: Column(
                 children: [
                   Row(
+                    mainAxisAlignment: .spaceBetween,
                     children: [
                       Column(children: [Text("Blecker st."), Text("open now")]),
+                      Text("750\$")
                     ],
                   ),
+
                 ],
               ),
             ),
