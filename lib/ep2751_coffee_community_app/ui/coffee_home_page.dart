@@ -22,6 +22,19 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
               color: Colors.black.withValues(alpha: .4),
             ),
           ),
+          Positioned(
+            child: (
+              child: Column(
+                children: [
+                  Row(
+                    children: [
+                      Column(children: [Text("Blecker st."), Text("open now")]),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
         ],
       ),
       bottomNavigationBar: BottomAppBar(
