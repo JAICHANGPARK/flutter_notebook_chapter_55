@@ -60,6 +60,24 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       ),
                     ],
                   ),
+                  Text("WHO'S IN STORE"),
+                  Row(
+                    children: [
+                      CircleAvatar(),
+                      CircleAvatar(),
+                      CircleAvatar(),
+                      CircleAvatar(),
+                    ],
+                  ),
+                  Container(
+                    height: 200,
+                    child: Row(
+                      children: [
+                        Expanded(child: Placeholder()),
+                        Expanded(child: CircleAvatar())
+                      ],
+                    )
+                  )
                 ],
               ),
             ),
