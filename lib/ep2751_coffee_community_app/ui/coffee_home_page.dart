@@ -79,9 +79,12 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                   Container(
                     height: 200,
                     child: Row(
+                      spacing: 8,
                       children: [
                         Expanded(child: Placeholder()),
-                        Expanded(child: CircleAvatar())
+                        Expanded(child: CircleAvatar(
+                          radius: 100,
+                        ))
                       ],
                     )
                   )
