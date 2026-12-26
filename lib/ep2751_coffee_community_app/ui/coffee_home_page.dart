@@ -19,6 +19,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
               "https://cdn.pixabay.com/photo/2018/11/08/23/52/man-3803551_1280.jpg",
               fit: .cover,
               colorBlendMode: BlendMode.darken,
+              color: Colors.black.withValues(alpha: .4),
             ),
           ),
         ],
