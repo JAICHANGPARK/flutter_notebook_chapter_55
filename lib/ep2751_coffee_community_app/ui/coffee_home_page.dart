@@ -51,7 +51,15 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                     ],
                   ),
                   Text("MIDNIGHT\nIN POLK ST."),
-                  Row(children: [Text("The Dreams"), Text("by Dream")]),
+                  Row(
+                    children: [
+                      Text("The Dreams"),
+                      Text("by Dream"),
+                      Column(
+                        children: [Icon(Icons.favorite_border), Text("2.6k")],
+                      ),
+                    ],
+                  ),
                 ],
               ),
             ),
