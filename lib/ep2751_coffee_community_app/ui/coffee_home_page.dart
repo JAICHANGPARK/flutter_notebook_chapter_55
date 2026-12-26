@@ -39,7 +39,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
               icon: Icon(Icons.music_note),
               iconSize: 30,
             ),
-            CircleAvatar(backgroundColor: Colors.white, radius: 32),
+            CircleAvatar(
+              backgroundColor: Colors.white,
+              radius: 32,
+              child: Icon(Icons.qr_code_scanner),
+            ),
             IconButton(
               onPressed: () {},
               icon: Icon(Icons.calendar_today),
