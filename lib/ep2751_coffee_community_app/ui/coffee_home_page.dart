@@ -23,6 +23,10 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
             ),
           ),
           Positioned(
+            left: 12,
+            right: 12,
+            bottom: 12,
+            top: 0,
             child: SafeArea(
               child: Column(
                 children: [
@@ -50,6 +54,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       Text("750\$"),
                     ],
                   ),
+                  Spacer(),
                   Text("MIDNIGHT\nIN POLK ST."),
                   Row(
                     children: [
