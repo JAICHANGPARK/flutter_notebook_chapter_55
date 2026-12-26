@@ -29,11 +29,13 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
             top: 0,
             child: SafeArea(
               child: Column(
+                crossAxisAlignment: .start,
                 children: [
                   Row(
                     mainAxisAlignment: .spaceBetween,
                     children: [
                       Column(
+                        crossAxisAlignment: .start,
                         children: [
                           Text(
                             "Blecker st.",
