@@ -72,14 +72,18 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       fontSize: 32,
                     ),),
                   Row(
+                    spacing: 4,
                     children: [
                       Text("The Dreams",
                         style: TextStyle(
-                          // fontWeight: .bold,
                           color: Colors.white,
                           fontSize: 16,
                         ),),
-                      Text("by Dream"),
+                      Text("by Dream",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 16,
+                        ),),
                       Column(
                         children: [Icon(Icons.favorite_border), Text("2.6k")],
                       ),
