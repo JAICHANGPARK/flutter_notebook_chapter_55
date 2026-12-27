@@ -99,9 +99,12 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                   ),
                   Gap(32),
                   Column(
+                    spacing: 8,
                     crossAxisAlignment: .start,
                     children: [
-                      Text("WHO'S IN STORE"),
+                      Text("WHO'S IN STORE",
+                        style: TextStyle(color: Colors.grey, fontSize: 15),
+                      ),
                       Row(
                         children: [
                           CircleAvatar(),
