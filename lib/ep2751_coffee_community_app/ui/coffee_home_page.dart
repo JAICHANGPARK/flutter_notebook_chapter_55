@@ -82,12 +82,10 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       spacing: 8,
                       children: [
                         Expanded(child: Placeholder()),
-                        Expanded(child: CircleAvatar(
-                          radius: 100,
-                        ))
+                        Expanded(child: CircleAvatar(radius: 100)),
                       ],
-                    )
-                  )
+                    ),
+                  ),
                 ],
               ),
             ),
