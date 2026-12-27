@@ -106,7 +106,9 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                         style: TextStyle(color: Colors.grey, fontSize: 15),
                       ),
                       Row(
+                        spacing: 4,
                         children: [
+                          CircleAvatar(),
                           CircleAvatar(),
                           CircleAvatar(),
                           CircleAvatar(),
@@ -122,7 +124,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                     child: Row(
                       spacing: 8,
                       children: [
-                        Expanded(child: Placeholder()),
+                        Expanded(child: Container(
+                          decoration: BoxDecoration(
+                            color: Colors.orange
+                          ),
+                        )),
                         Expanded(child: CircleAvatar(radius: 100)),
                       ],
                     ),
