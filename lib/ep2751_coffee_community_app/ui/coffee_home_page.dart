@@ -102,7 +102,8 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                     spacing: 8,
                     crossAxisAlignment: .start,
                     children: [
-                      Text("WHO'S IN STORE",
+                      Text(
+                        "WHO'S IN STORE",
                         style: TextStyle(color: Colors.grey, fontSize: 15),
                       ),
                       Row(
@@ -120,16 +121,23 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                   Gap(16),
 
                   Container(
-                    height: 200,
+                    height: 190,
                     child: Row(
                       spacing: 8,
                       children: [
-                        Expanded(child: Container(
-                          decoration: BoxDecoration(
-                            color: Colors.orange
+                        Expanded(
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: .fromRGBO(255, 172, 0, 1),
+                            ),
                           ),
-                        )),
-                        Expanded(child: CircleAvatar(radius: 100)),
+                        ),
+                        Expanded(
+                          child: CircleAvatar(
+                            radius: 100,
+                            backgroundColor: .fromRGBO(255, 17, 0, 1),
+                          ),
+                        ),
                       ],
                     ),
                   ),
