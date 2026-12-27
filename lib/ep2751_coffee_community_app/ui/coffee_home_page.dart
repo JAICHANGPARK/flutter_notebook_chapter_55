@@ -99,6 +99,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                   ),
                   Gap(32),
                   Column(
+                    crossAxisAlignment: .start,
                     children: [
                       Text("WHO'S IN STORE"),
                       Row(
@@ -111,6 +112,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       ),
                     ],
                   ),
+                  Gap(16),
 
                   Container(
                     height: 200,
