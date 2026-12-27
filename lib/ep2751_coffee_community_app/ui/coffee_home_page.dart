@@ -98,15 +98,20 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                     ],
                   ),
                   Gap(32),
-                  Text("WHO'S IN STORE"),
-                  Row(
+                  Column(
                     children: [
-                      CircleAvatar(),
-                      CircleAvatar(),
-                      CircleAvatar(),
-                      CircleAvatar(),
+                      Text("WHO'S IN STORE"),
+                      Row(
+                        children: [
+                          CircleAvatar(),
+                          CircleAvatar(),
+                          CircleAvatar(),
+                          CircleAvatar(),
+                        ],
+                      ),
                     ],
                   ),
+
                   Container(
                     height: 200,
                     child: Row(
