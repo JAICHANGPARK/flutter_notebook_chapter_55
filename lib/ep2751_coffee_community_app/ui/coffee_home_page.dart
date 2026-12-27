@@ -42,6 +42,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                             style: TextStyle(
                               color: Colors.white,
                               fontWeight: .bold,
+                              fontSize: 16,
                             ),
                           ),
                           Text(
@@ -64,10 +65,20 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                     ],
                   ),
                   Spacer(),
-                  Text("MIDNIGHT\nIN POLK ST."),
+                  Text("MIDNIGHT\nIN POLK ST.",
+                    style: TextStyle(
+                      fontWeight: .bold,
+                      color: Colors.white,
+                      fontSize: 32,
+                    ),),
                   Row(
                     children: [
-                      Text("The Dreams"),
+                      Text("The Dreams",
+                        style: TextStyle(
+                          // fontWeight: .bold,
+                          color: Colors.white,
+                          fontSize: 16,
+                        ),),
                       Text("by Dream"),
                       Column(
                         children: [Icon(Icons.favorite_border), Text("2.6k")],
