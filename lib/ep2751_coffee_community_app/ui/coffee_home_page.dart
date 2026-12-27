@@ -1,3 +1,4 @@
+import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CoffeeHomePage extends StatefulWidget {
@@ -84,18 +85,19 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                         "by Dream",
                         style: TextStyle(color: Colors.grey, fontSize: 16),
                       ),
-                      
+                      Spacer(),
                       Column(
                         children: [
                           Icon(Icons.favorite_border, color: Colors.grey),
                           Text(
                             "2.6k",
-                            style: TextStyle(color: Colors.grey, fontSize: 16),
+                            style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],
                       ),
                     ],
                   ),
+                  Gap(32),
                   Text("WHO'S IN STORE"),
                   Row(
                     children: [
