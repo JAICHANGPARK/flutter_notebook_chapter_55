@@ -47,13 +47,20 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                           Text(
                             "open now",
                             style: TextStyle(
-                              color: Colors.white,
+                              color: Colors.grey,
                               fontWeight: .bold,
                             ),
                           ),
                         ],
                       ),
-                      Text("750\$"),
+                      Text(
+                        "750\$",
+                        style: TextStyle(
+                          fontWeight: .bold,
+                          color: Colors.white,
+                          fontSize: 20,
+                        ),
+                      ),
                     ],
                   ),
                   Spacer(),
