@@ -22,7 +22,14 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                 top: 16,
                 right: 16,
                 bottom: 62,
-                child: Placeholder())]),
+                child: Placeholder()),
+              Positioned(
+                  top: 16,
+                  left: 28,
+                  right: 28,
+                  bottom: 42,
+                  child: Placeholder())
+            ]),
           ),
         ],
       ),
