@@ -1,3 +1,5 @@
+import 'package:flutter_notebook_chapter_55/ep2751_coffee_community_app/ui/coffee_event_page.dart';
+import 'package:flutter_notebook_chapter_55/ep2751_coffee_community_app/ui/coffee_home_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CoffeeMainPage extends StatefulWidget {
@@ -11,6 +13,15 @@ class _CoffeeMainPageState extends State<CoffeeMainPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.black,
+      body: IndexedStack(
+        children: [
+          CoffeeHomePage(),
+          Placeholder(),
+          CoffeeEventPage(),
+          Placeholder(),
+        ],
+      ),
       bottomNavigationBar: BottomAppBar(
         color: Colors.black,
         child: Row(
