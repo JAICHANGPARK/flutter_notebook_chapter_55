@@ -39,7 +39,11 @@ class _CoffeeMainPageState extends State<CoffeeMainPage> {
               iconSize: 30,
             ),
             IconButton(
-              onPressed: () {},
+              onPressed: () {
+                setState(() {
+                  pageNum = 1;
+                });
+              },
               icon: Icon(Icons.music_note),
               iconSize: 30,
             ),
@@ -49,7 +53,11 @@ class _CoffeeMainPageState extends State<CoffeeMainPage> {
               child: Icon(Icons.qr_code_scanner),
             ),
             IconButton(
-              onPressed: () {},
+              onPressed: () {
+                setState(() {
+                  pageNum = 2;
+                });
+              },
               icon: Icon(Icons.calendar_today),
               iconSize: 30,
             ),
