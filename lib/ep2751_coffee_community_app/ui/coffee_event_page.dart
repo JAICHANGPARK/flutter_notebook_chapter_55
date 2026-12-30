@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-
 class CoffeeEventPage extends StatefulWidget {
   const new({super.key});
 
@@ -11,10 +10,22 @@ class CoffeeEventPage extends StatefulWidget {
 class _CoffeeEventPageState extends State<CoffeeEventPage> {
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-
-      ],
+    return SafeArea(
+      child: Column(
+        children: [
+          Container(height: 200, child: Stack(
+            children: [Placeholder()],
+          )),
+          Expanded(
+            child: Stack(children: [Positioned(
+                left: 16,
+                top: 16,
+                right: 16,
+                bottom: 62,
+                child: Placeholder())]),
+          ),
+        ],
+      ),
     );
   }
 }
