@@ -17,6 +17,7 @@ class _CoffeeMainPageState extends State<CoffeeMainPage> {
     return Scaffold(
       backgroundColor: Colors.black,
       body: IndexedStack(
+        index: pageNum,
         children: [
           CoffeeHomePage(),
           Placeholder(),
