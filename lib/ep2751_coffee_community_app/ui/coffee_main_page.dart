@@ -11,7 +11,7 @@ class CoffeeMainPage extends StatefulWidget {
 
 class _CoffeeMainPageState extends State<CoffeeMainPage> {
   int pageNum = 0;
-  
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -30,7 +30,11 @@ class _CoffeeMainPageState extends State<CoffeeMainPage> {
           mainAxisAlignment: .spaceBetween,
           children: [
             IconButton(
-              onPressed: () {},
+              onPressed: () {
+                setState(() {
+                  pageNum = 0;
+                });
+              },
               icon: Icon(Icons.home_outlined),
               iconSize: 30,
             ),
