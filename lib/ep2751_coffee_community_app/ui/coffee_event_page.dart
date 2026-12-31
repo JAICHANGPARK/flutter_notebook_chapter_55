@@ -13,29 +13,41 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
     return SafeArea(
       child: Column(
         children: [
-          Container(height: 200, child: Stack(
-            children: [Placeholder()],
-          )),
+          Container(
+            height: 200,
+            child: Stack(
+              children: [
+                Positioned(child: Text("EVENTS",style: TextStyle(),)),
+                Positioned(child: Text("SEPTEMBER")),
+              ],
+            ),
+          ),
           Expanded(
-            child: Stack(children: [Positioned(
-                left: 16,
-                top: 16,
-                right: 16,
-                bottom: 62,
-                child: Placeholder()),
-              Positioned(
+            child: Stack(
+              children: [
+                Positioned(
+                  left: 16,
+                  top: 16,
+                  right: 16,
+                  bottom: 62,
+                  child: Placeholder(),
+                ),
+                Positioned(
                   top: 16,
                   left: 28,
                   right: 28,
                   bottom: 42,
-                  child: Placeholder()),
-              Positioned(
+                  child: Placeholder(),
+                ),
+                Positioned(
                   top: 16,
                   left: 42,
                   right: 42,
                   bottom: 24,
-                  child: Placeholder())
-            ]),
+                  child: Placeholder(),
+                ),
+              ],
+            ),
           ),
         ],
       ),
