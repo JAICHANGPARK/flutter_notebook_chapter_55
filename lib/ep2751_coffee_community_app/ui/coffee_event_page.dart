@@ -17,7 +17,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
         spacing: 16,
         children: [
           Container(
-            height: 150,
+            height: 140,
             child: Stack(
               children: [
                 Positioned(
@@ -38,10 +38,10 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                 ),
                 Positioned(
                   bottom: 0,
-                  left: 52,
+                  left: 72,
                   right: 0,
                   child: Transform.rotate(
-                    angle: -.25 / 4 * pi,
+                    angle: -.23 / 4 * pi,
                     child: Text(
                       "SEPTEMBER",
                       style: TextStyle(color: Colors.orange, fontSize: 42),
