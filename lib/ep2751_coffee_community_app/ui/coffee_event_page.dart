@@ -62,7 +62,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                   right: 42,
                   bottom: 24,
                   child: Container(
-                    decoration: BoxDecoration(color: .fromRGBO(225, 172, 0, 1)),
+                    decoration: BoxDecoration(color: .fromRGBO(2, 38, 175, 1)),
                   ),
                 ),
                 Positioned(
