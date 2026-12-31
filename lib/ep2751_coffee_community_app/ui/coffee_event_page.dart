@@ -16,19 +16,21 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
       child: Column(
         children: [
           Container(
-            height: 200,
+            height: 150,
             child: Stack(
               children: [
                 Positioned(
                   top: 0,
                   left: 0,
                   right: 0,
-                  child: Text(
-                    "EVENTS",
-                    style: TextStyle(
-                      fontWeight: .bold,
-                      fontSize: 82,
-                      color: Colors.white,
+                  child: Center(
+                    child: Text(
+                      "EVENTS",
+                      style: TextStyle(
+                        fontWeight: .bold,
+                        fontSize: 82,
+                        color: Colors.white,
+                      ),
                     ),
                   ),
                 ),
@@ -41,7 +43,8 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                       angle: - .25 / 4 * pi,
                       child: Text(
                         "SEPTEMBER",
-                        style: TextStyle(color: Colors.orange),
+                        style: TextStyle(color: Colors.orange,
+                        fontSize: 42),
                       ),
                     ),
                   ),
