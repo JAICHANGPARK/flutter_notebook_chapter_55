@@ -17,9 +17,13 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
             height: 200,
             child: Stack(
               children: [
-                Positioned(child: Text("EVENTS",style: TextStyle(
+                Positioned(
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    child: Text("EVENTS",style: TextStyle(
                   fontWeight: .bold,
-                  fontSize: 32,
+                  fontSize: 72,
                   color: Colors.white,
                 ),)),
                 Positioned(child: Text("SEPTEMBER")),
