@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 class CoffeeEventPage extends StatefulWidget {
@@ -18,15 +20,30 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
             child: Stack(
               children: [
                 Positioned(
-                    top: 0,
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  child: Text(
+                    "EVENTS",
+                    style: TextStyle(
+                      fontWeight: .bold,
+                      fontSize: 82,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+                Positioned(
+                    bottom: 0,
                     left: 0,
                     right: 0,
-                    child: Text("EVENTS",style: TextStyle(
-                  fontWeight: .bold,
-                  fontSize: 72,
-                  color: Colors.white,
-                ),)),
-                Positioned(child: Text("SEPTEMBER")),
+                    child: Center(
+                      child: Transform.rotate(
+                        angle: -3/4 * pi,
+                        child: Text("SEPTEMBER", style: TextStyle(
+                          color: Colors.orange,
+                        ),),
+                      ),
+                    )),
               ],
             ),
           ),
