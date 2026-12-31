@@ -31,7 +31,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                         fontWeight: .bold,
                         fontSize: 82,
                         color: Colors.white,
-                        letterSpacing: 12
+                        letterSpacing: 12,
                       ),
                     ),
                   ),
@@ -41,11 +41,10 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                   left: 52,
                   right: 0,
                   child: Transform.rotate(
-                    angle: - .25 / 4 * pi,
+                    angle: -.25 / 4 * pi,
                     child: Text(
                       "SEPTEMBER",
-                      style: TextStyle(color: Colors.orange,
-                      fontSize: 42),
+                      style: TextStyle(color: Colors.orange, fontSize: 42),
                     ),
                   ),
                 ),
@@ -55,26 +54,34 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
           Expanded(
             child: Stack(
               children: [
+
+
                 Positioned(
-                  left: 16,
                   top: 16,
-                  right: 16,
-                  bottom: 62,
-                  child: Placeholder(),
+                  left: 42,
+                  right: 42,
+                  bottom: 24,
+                  child: Container(
+                    decoration: BoxDecoration(color: .fromRGBO(225, 172, 0, 1)),
+                  ),
                 ),
                 Positioned(
                   top: 16,
                   left: 28,
                   right: 28,
                   bottom: 42,
-                  child: Placeholder(),
+                  child: Container(
+                    decoration: BoxDecoration(color: .fromRGBO(225, 172, 0, 1)),
+                  ),
                 ),
                 Positioned(
+                  left: 16,
                   top: 16,
-                  left: 42,
-                  right: 42,
-                  bottom: 24,
-                  child: Placeholder(),
+                  right: 16,
+                  bottom: 62,
+                  child: Container(
+                    decoration: BoxDecoration(color: .fromRGBO(225, 17, 0, 1)),
+                  ),
                 ),
               ],
             ),
