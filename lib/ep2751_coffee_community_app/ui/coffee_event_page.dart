@@ -14,6 +14,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
   Widget build(BuildContext context) {
     return SafeArea(
       child: Column(
+        spacing: 16,
         children: [
           Container(
             height: 150,
