@@ -33,17 +33,19 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                   ),
                 ),
                 Positioned(
-                    bottom: 0,
-                    left: 0,
-                    right: 0,
-                    child: Center(
-                      child: Transform.rotate(
-                        angle: -3/4 * pi,
-                        child: Text("SEPTEMBER", style: TextStyle(
-                          color: Colors.orange,
-                        ),),
+                  bottom: 0,
+                  left: 0,
+                  right: 0,
+                  child: Center(
+                    child: Transform.rotate(
+                      angle: - .25 / 4 * pi,
+                      child: Text(
+                        "SEPTEMBER",
+                        style: TextStyle(color: Colors.orange),
                       ),
-                    )),
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
