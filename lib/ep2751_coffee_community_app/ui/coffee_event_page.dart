@@ -85,7 +85,11 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                         Container(
                           height: 160,
                           child: Placeholder(),
-                        )
+                        ),
+                        Text("SEP 12 10:00 AM"),
+                        Text("HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING"),
+                        Spacer(),
+
                       ],
                     ),
                   ),
