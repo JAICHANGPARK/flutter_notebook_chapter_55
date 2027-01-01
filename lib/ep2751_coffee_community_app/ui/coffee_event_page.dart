@@ -91,6 +91,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                         ),
                         Text(
                           "HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING",
+                          style: TextStyle(fontWeight: .bold, fontSize: 32),
                         ),
                         Spacer(),
                         Row(
