@@ -95,7 +95,10 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                             Container(
                               padding: .all(6),
                               decoration: BoxDecoration(border: .all(width: 2)),
-                              child: Text("20 SPOTS LEFT",style: TextStyle(),),
+                              child: Text(
+                                "20 SPOTS LEFT",
+                                style: TextStyle(fontWeight: .bold),
+                              ),
                             ),
                             CircleAvatar(
                               radius: 24,
