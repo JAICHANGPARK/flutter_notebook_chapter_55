@@ -83,23 +83,28 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                     child: Column(
                       crossAxisAlignment: .start,
                       children: [
-                        Container(
-                          height: 160,
-                          child: Placeholder(),
-                        ),
+                        Container(height: 160, child: Placeholder()),
                         Text("SEP 12 10:00 AM"),
-                        Text("HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING"),
+                        Text(
+                          "HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING",
+                        ),
                         Spacer(),
                         Row(
+                          mainAxisAlignment: .spaceBetween,
                           children: [
                             Container(
-                              decoration: BoxDecoration(border: .all()),
-                              child: Text("20 SPOTS LEFT"),
+                              padding: .all(6),
+                              decoration: BoxDecoration(border: .all(width: 2)),
+                              child: Text("20 SPOTS LEFT",style: TextStyle(),),
                             ),
-                            CircleAvatar()
+                            CircleAvatar(
+                              radius: 24,
+                              backgroundColor: Colors.black,
+                              foregroundColor: .fromRGBO(225, 17, 0, 1),
+                              child: Icon(Icons.arrow_right_alt),
+                            ),
                           ],
-                        )
-
+                        ),
                       ],
                     ),
                   ),
