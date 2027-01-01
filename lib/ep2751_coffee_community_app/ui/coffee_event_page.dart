@@ -81,6 +81,7 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                     padding: .all(16),
                     decoration: BoxDecoration(color: .fromRGBO(225, 17, 0, 1)),
                     child: Column(
+                      crossAxisAlignment: .start,
                       children: [
                         Container(
                           height: 160,
