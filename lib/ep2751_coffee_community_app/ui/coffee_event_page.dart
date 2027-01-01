@@ -82,9 +82,13 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                     decoration: BoxDecoration(color: .fromRGBO(225, 17, 0, 1)),
                     child: Column(
                       crossAxisAlignment: .start,
+                      spacing: 16,
                       children: [
                         Container(height: 160, child: Placeholder()),
-                        Text("SEP 12 10:00 AM"),
+                        Text(
+                          "SEP 12 10:00 AM",
+                          style: TextStyle(fontWeight: .bold),
+                        ),
                         Text(
                           "HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING",
                         ),
