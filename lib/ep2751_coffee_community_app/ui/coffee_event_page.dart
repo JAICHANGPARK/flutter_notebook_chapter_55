@@ -54,8 +54,6 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
           Expanded(
             child: Stack(
               children: [
-
-
                 Positioned(
                   top: 16,
                   left: 42,
