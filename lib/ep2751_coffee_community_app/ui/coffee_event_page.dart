@@ -90,6 +90,15 @@ class _CoffeeEventPageState extends State<CoffeeEventPage> {
                         Text("SEP 12 10:00 AM"),
                         Text("HAPPY NEW YEAR, VINYL RECORDS & POUR-OVER EVENING"),
                         Spacer(),
+                        Row(
+                          children: [
+                            Container(
+                              decoration: BoxDecoration(border: .all()),
+                              child: Text("20 SPOTS LEFT"),
+                            ),
+                            CircleAvatar()
+                          ],
+                        )
 
                       ],
                     ),
