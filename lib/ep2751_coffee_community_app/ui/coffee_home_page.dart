@@ -176,7 +176,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                             ),
                             child: Column(
                               children: [
-                                
+                                Text("TONIGHT"),
+                                Text("DJ\nNIGHT"),
+                                Spacer(),
+                                Text("9PM -- LATE")
+
                               ],
                             ),
 
