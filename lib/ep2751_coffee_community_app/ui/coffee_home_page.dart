@@ -176,6 +176,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                             ),
                             padding: .symmetric(horizontal: 16),
                             child: Column(
+                              spacing: 12,
                               mainAxisAlignment: .center,
                               children: [
                                 Text("TONIGHT"),
@@ -184,9 +185,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                                   style: TextStyle(
                                     fontWeight: .bold,
                                     fontSize: 26,
+                                    height: 1
                                   ),
                                   textAlign: .center,
                                 ),
+                                Gap(5),
                                 Text("9PM -- LATE"),
                               ],
                             ),
