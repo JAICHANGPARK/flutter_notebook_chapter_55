@@ -135,30 +135,35 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                               spacing: 4,
                               crossAxisAlignment: .start,
                               children: [
-                                Row(
-                                  children: [
-                                    Text("CHALLENGE"),
-                                    Text("1/3"),
-                                  ],
+                                Row(children: [Text("CHALLENGE"), Text("1/3")]),
+                                Text(
+                                  "FIRST\nPOUR",
+                                  style: TextStyle(
+                                    fontWeight: .bold,
+                                    fontSize: 24,
+                                  ),
                                 ),
-                                Text("FIRST\nPOUR",style: TextStyle(
-                                  fontWeight: .bold,
-                                  fontSize: 24
-                                ),),
                                 Spacer(),
                                 Row(
                                   children: [
-                                    Expanded(child: Text("Complete 3\npours this week", style: TextStyle(
-                                      fontSize: 12,
-                                    ),)),
+                                    Expanded(
+                                      child: Text(
+                                        "Complete 3\npours this week",
+                                        style: TextStyle(fontSize: 12),
+                                      ),
+                                    ),
                                     CircleAvatar(
                                       backgroundColor: Colors.black,
                                       child: Icon(Icons.arrow_forward),
-                                      foregroundColor:.fromRGBO(255, 172, 0, 1),
-                                    )
+                                      foregroundColor: .fromRGBO(
+                                        255,
+                                        172,
+                                        0,
+                                        1,
+                                      ),
+                                    ),
                                   ],
-                                )
-
+                                ),
                               ],
                             ),
                           ),
@@ -178,7 +183,6 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
           ),
         ],
       ),
-
     );
   }
 }
