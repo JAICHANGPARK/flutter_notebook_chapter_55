@@ -130,6 +130,16 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                             decoration: BoxDecoration(
                               color: .fromRGBO(255, 172, 0, 1),
                             ),
+                            child: Column(
+                              children: [
+                                Row(
+                                  children: [
+                                    
+                                  ],
+                                )
+                                Text("CHALLENGE"),
+                              ],
+                            ),
                           ),
                         ),
                         Expanded(
