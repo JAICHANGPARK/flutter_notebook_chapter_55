@@ -127,10 +127,13 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                       children: [
                         Expanded(
                           child: Container(
+                            padding: .all(14),
                             decoration: BoxDecoration(
                               color: .fromRGBO(255, 172, 0, 1),
                             ),
                             child: Column(
+                              spacing: 4,
+                              crossAxisAlignment: .start,
                               children: [
                                 Row(
                                   children: [
