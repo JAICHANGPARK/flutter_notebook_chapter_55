@@ -184,7 +184,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                                   "DJ\nNIGHT",
                                   style: TextStyle(
                                     fontWeight: .bold,
-                                    fontSize: 26,
+                                    fontSize: 30,
                                     height: 1
                                   ),
                                   textAlign: .center,
