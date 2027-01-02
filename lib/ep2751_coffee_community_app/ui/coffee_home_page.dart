@@ -139,9 +139,11 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                                   ],
                                 ),
                                 Text("FIRST\nPOUR"),
+                                Spacer(),
                                 Row(
                                   children: [
-                                    
+                                    Expanded(child: Text("Complete 3\npours this week")),
+                                    CircleAvatar()
                                   ],
                                 )
 
