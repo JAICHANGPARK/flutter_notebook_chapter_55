@@ -134,10 +134,17 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                               children: [
                                 Row(
                                   children: [
+                                    Text("CHALLENGE"),
+                                    Text("1/3"),
+                                  ],
+                                ),
+                                Text("FIRST\nPOUR"),
+                                Row(
+                                  children: [
                                     
                                   ],
                                 )
-                                Text("CHALLENGE"),
+
                               ],
                             ),
                           ),
