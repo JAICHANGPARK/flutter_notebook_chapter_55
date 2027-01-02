@@ -169,9 +169,12 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                           ),
                         ),
                         Expanded(
-                          child: CircleAvatar(
-                            radius: 100,
-                            backgroundColor: .fromRGBO(255, 17, 0, 1),
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: .fromRGBO(255, 17, 0, 1),
+                            ),
+
+
                           ),
                         ),
                       ],
