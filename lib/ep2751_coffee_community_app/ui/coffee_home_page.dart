@@ -154,6 +154,7 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                                     CircleAvatar(
                                       backgroundColor: Colors.black,
                                       child: Icon(Icons.arrow_forward),
+                                      foregroundColor:.fromRGBO(255, 172, 0, 1),
                                     )
                                   ],
                                 )
