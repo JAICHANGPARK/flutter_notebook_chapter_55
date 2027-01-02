@@ -174,17 +174,22 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                               shape: .circle,
                               color: .fromRGBO(255, 17, 0, 1),
                             ),
+                            padding: .symmetric(horizontal: 16),
                             child: Column(
+                              mainAxisAlignment: .center,
                               children: [
                                 Text("TONIGHT"),
-                                Text("DJ\nNIGHT"),
-                                Spacer(),
-                                Text("9PM -- LATE")
-
+                                Text(
+                                  "DJ\nNIGHT",
+                                  style: TextStyle(
+                                    fontWeight: .bold,
+                                    fontSize: 26,
+                                  ),
+                                  textAlign: .center,
+                                ),
+                                Text("9PM -- LATE"),
                               ],
                             ),
-
-
                           ),
                         ),
                       ],
