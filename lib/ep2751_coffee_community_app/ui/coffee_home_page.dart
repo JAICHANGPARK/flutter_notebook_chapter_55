@@ -141,12 +141,20 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                                     Text("1/3"),
                                   ],
                                 ),
-                                Text("FIRST\nPOUR"),
+                                Text("FIRST\nPOUR",style: TextStyle(
+                                  fontWeight: .bold,
+                                  fontSize: 24
+                                ),),
                                 Spacer(),
                                 Row(
                                   children: [
-                                    Expanded(child: Text("Complete 3\npours this week")),
-                                    CircleAvatar()
+                                    Expanded(child: Text("Complete 3\npours this week", style: TextStyle(
+                                      fontSize: 12,
+                                    ),)),
+                                    CircleAvatar(
+                                      backgroundColor: Colors.black,
+                                      child: Icon(Icons.arrow_forward),
+                                    )
                                   ],
                                 )
 
