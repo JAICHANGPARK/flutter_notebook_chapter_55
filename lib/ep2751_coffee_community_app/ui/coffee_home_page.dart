@@ -171,7 +171,13 @@ class _CoffeeHomePageState extends State<CoffeeHomePage> {
                         Expanded(
                           child: Container(
                             decoration: BoxDecoration(
+                              shape: .circle,
                               color: .fromRGBO(255, 17, 0, 1),
+                            ),
+                            child: Column(
+                              children: [
+                                
+                              ],
                             ),
 
 
